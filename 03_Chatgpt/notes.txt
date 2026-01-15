@@ -1,0 +1,13 @@
+in chat gpt we are having 3 step (01.0ng) 
+1.generative pre traing as mention in (02.png)
+    here we can perform summarization classifiaction but not chat conversation so we go to step 2
+
+2.supervised fine tuning (03.png)
+    when we do step it gves out put which in the taining data only what if the data is not i n traing data so 
+    then we wll move to step 3
+
+3.Reinforcement Learning (04.png)
+    response arnking 
+    reward model 
+    
+
